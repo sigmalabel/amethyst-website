@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T03:12:29.576Z",
-  "total_streams": 122088,
-  "formatted_total": "122,088",
+  "updated_at": "2026-12-20T02:55:32.518Z",
+  "total_streams": 122208,
+  "formatted_total": "122,208",
   "tracks": [
     {
       "id": "1",
@@ -9,8 +9,8 @@
       "title": "she don't want me",
       "artist": "HEATIT",
       "type": "single",
-      "streams": 37765,
-      "formatted_streams": "37,765",
+      "streams": 37783,
+      "formatted_streams": "37,783",
       "spotify_url": "https://open.spotify.com/track/6ULNS7oJFnrmnzBOaXrcuf"
     },
     {
@@ -19,8 +19,8 @@
       "title": "BURNING STAR",
       "artist": "HEATIT // YOUNGPLXYA",
       "type": "single",
-      "streams": 30183,
-      "formatted_streams": "30,183",
+      "streams": 30188,
+      "formatted_streams": "30,188",
       "spotify_url": "https://open.spotify.com/track/0fziDUsyfHK6d0sbupkxaW"
     },
     {
@@ -29,15 +29,15 @@
       "title": "MONTAGEM XOLO",
       "artist": "ANMANE",
       "type": "ep",
-      "streams": 54140,
-      "formatted_streams": "54,140",
+      "streams": 54237,
+      "formatted_streams": "54,237",
       "spotify_url": "https://open.spotify.com/album/0UpRh1CvKSMZf8COHwq2un",
       "ep_breakdown": [
         {
           "id": "7FqVHksygFksRHo8XU0Bp7",
           "name": "MONTAGEM XOLO",
-          "streams": 1648,
-          "formatted": "1,648"
+          "streams": 1651,
+          "formatted": "1,651"
         },
         {
           "id": "1o4cvjZZarlPOjWrymeCE4",
@@ -48,20 +48,20 @@
         {
           "id": "6ajVptR4Vv9XfILOWf8YIW",
           "name": "MONTAGEM XOLO - Slowed",
-          "streams": 19025,
-          "formatted": "19,025"
+          "streams": 19052,
+          "formatted": "19,052"
         },
         {
           "id": "74AThgedQi5uJFtGaWpiu1",
           "name": "MONTAGEM XOLO - Super Slowed",
-          "streams": 8483,
-          "formatted": "8,483"
+          "streams": 8495,
+          "formatted": "8,495"
         },
         {
           "id": "5x01M5yHTtvirGZaoLNW7M",
           "name": "MONTAGEM XOLO - Ultra Slowed",
-          "streams": 24984,
-          "formatted": "24,984"
+          "streams": 25039,
+          "formatted": "25,039"
         }
       ]
     }
